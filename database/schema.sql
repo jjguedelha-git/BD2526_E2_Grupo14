@@ -1,6 +1,6 @@
 /*Grupo 14 - TP 13; Carolina Guedelha, nº 64126; Maria Gonçalves, nº 64159; Viviana Lourenço, nº 64165*/
-DROP SCHEMA bd014_schema CASCADE;
-CREATE SCHEMA bd014_schema;
+--DROP SCHEMA bd014_schema CASCADE;
+--CREATE SCHEMA bd014_schema;
 
 
 SET search_path TO bd014_schema, public;
@@ -21,10 +21,6 @@ CREATE TABLE utilizador (
 
 
 SELECT * FROM utilizador;
-
-
-
-
 
 
 CREATE TABLE artista (
